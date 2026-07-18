@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:#12332e;background:#ffffff;-webkit-font-smoothing:antialiased}
+  a{color:#1668d4;text-decoration:none}
+  a:hover{color:#0b3f9e}
+  @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+  @keyframes floaty2{0%,100%{transform:translateY(0)}50%{transform:translateY(-22px)}}
+</style>
+</helmet>
+
+<div style="width:100%;overflow-x:hidden">
+
+  <!-- NAV -->
+  <header style="position:sticky;top:0;z-index:50;background:rgba(255,255,255,0.86);backdrop-filter:blur(12px);border-bottom:1px solid #e7eef7">
+    <nav style="max-width:1200px;margin:0 auto;padding:12px 28px;display:flex;align-items:center;justify-content:space-between;gap:24px">
+      <a href="#top" style="display:flex;align-items:center;gap:10px">
+        <img src="assets/root-logo.png" alt="Batang Palangki Web" style="height:68px;width:auto;display:block" />
+      </a>
+      <div style="display:flex;align-items:center;gap:34px">
+        <a href="#layanan" style="color:#3a4a57;font-weight:600;font-size:15px">Layanan</a>
+        <a href="#keunggulan" style="color:#3a4a57;font-weight:600;font-size:15px">Keunggulan</a>
+        <a href="#kontak" style="color:#3a4a57;font-weight:600;font-size:15px">Kontak</a>
+        <a href="https://wa.me/6282288231533" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;background:#1668d4;color:#fff;font-weight:700;font-size:15px;padding:11px 22px;border-radius:999px;box-shadow:0 8px 20px rgba(22,104,212,0.28)" style-hover="background:#0b3f9e;color:#fff">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.1c-.24.68-1.42 1.31-1.95 1.36-.5.05-1.13.07-1.83-.11-.42-.13-.96-.31-1.66-.61-2.92-1.26-4.82-4.2-4.97-4.4-.15-.19-1.2-1.59-1.2-3.03s.76-2.15 1.03-2.45c.27-.29.58-.36.78-.36l.56.01c.18 0 .42-.07.65.5.24.58.82 2.02.89 2.17.07.15.12.32.02.51-.09.19-.14.31-.28.48-.14.16-.29.36-.42.49-.14.14-.28.29-.12.56.16.27.72 1.18 1.54 1.91 1.06.94 1.95 1.24 2.22 1.38.27.14.43.12.59-.07.16-.19.68-.79.86-1.06.18-.27.36-.22.61-.13.24.09 1.55.73 1.82.86.27.14.44.2.51.31.07.12.07.68-.17 1.35Z"/></svg>
+          WhatsApp
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="top" style="position:relative;background:linear-gradient(135deg,#1a73d8 0%,#0d4bad 52%,#0a2f7d 100%);color:#fff;overflow:hidden">
+    <div style="position:absolute;top:-120px;right:-80px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(47,192,192,0.35),transparent 70%);pointer-events:none"></div>
+    <div style="position:absolute;bottom:-140px;left:-100px;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,0.12),transparent 70%);pointer-events:none"></div>
+    <div style="max-width:1200px;margin:0 auto;padding:84px 28px 96px;display:grid;grid-template-columns:1.05fr 0.95fr;gap:56px;align-items:center">
+      <div>
+        <span style="display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,0.14);border:1px solid rgba(255,255,255,0.25);padding:8px 16px;border-radius:999px;font-size:13.5px;font-weight:600;letter-spacing:0.02em">
+          <span style="width:8px;height:8px;border-radius:50%;background:#5ee6d0;display:inline-block"></span>
+          Digitalisasi Sekolah &amp; Madrasah
+        </span>
+        <h1 style="font-family:'Poppins',sans-serif;font-weight:800;font-size:60px;line-height:1.05;letter-spacing:-0.02em;margin:22px 0 0">Wujudkan<br>Sekolah Digital</h1>
+        <p style="font-size:18px;line-height:1.65;color:rgba(255,255,255,0.9);max-width:520px;margin:22px 0 0;font-weight:400">Root.net membantu sekolah bertransformasi ke era digital — mulai dari website profil, sistem informasi akademik, hingga PPDB online yang mudah dikelola.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:34px">
+          <a href="https://wa.me/6282288231533?text=Halo%20Root.net,%20saya%20ingin%20mendigitalisasi%20sekolah%20kami" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:9px;background:#fff;color:#0d4bad;font-weight:700;font-size:16px;padding:16px 30px;border-radius:999px;box-shadow:0 14px 30px rgba(0,0,0,0.18)" style-hover="background:#eaf2ff;color:#0a2f7d">Coba Sekarang</a>
+          <a href="#layanan" style="display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.4);color:#fff;font-weight:700;font-size:16px;padding:16px 30px;border-radius:999px" style-hover="background:rgba(255,255,255,0.22);color:#fff">Lihat Layanan</a>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:26px;margin-top:40px">
+          <div style="display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5ee6d0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Include Hosting
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5ee6d0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Domain Gratis (.sch.id)
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5ee6d0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Call Center 24/7
+          </div>
+        </div>
+      </div>
+
+      <!-- CSS BROWSER MOCKUP -->
+      <div style="position:relative">
+        <div style="position:absolute;top:-26px;right:-10px;width:70px;height:70px;border-radius:18px;background:linear-gradient(135deg,#2fc0c0,#1aa3a3);box-shadow:0 16px 30px rgba(0,0,0,0.22);animation:floaty 5.5s ease-in-out infinite;display:flex;align-items:center;justify-content:center">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg>
+        </div>
+        <div style="position:absolute;bottom:-24px;left:-22px;width:66px;height:66px;border-radius:50%;background:linear-gradient(135deg,#ffc0d6,#f78fb3);box-shadow:0 16px 30px rgba(0,0,0,0.2);animation:floaty2 6.5s ease-in-out infinite;display:flex;align-items:center;justify-content:center">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+        </div>
+        <div style="background:#fff;border-radius:20px;box-shadow:0 30px 60px rgba(3,20,60,0.35);overflow:hidden">
+          <div style="display:flex;align-items:center;gap:8px;padding:14px 18px;background:#f2f6fc;border-bottom:1px solid #e7eef7">
+            <span style="width:11px;height:11px;border-radius:50%;background:#ff5f57"></span>
+            <span style="width:11px;height:11px;border-radius:50%;background:#febc2e"></span>
+            <span style="width:11px;height:11px;border-radius:50%;background:#28c840"></span>
+            <span style="margin-left:14px;flex:1;height:22px;border-radius:999px;background:#e3ebf5;display:flex;align-items:center;padding:0 12px;font-size:11px;color:#7d8ca0;font-family:'Plus Jakarta Sans'">🔒 sdnusantara.sch.id</span>
+          </div>
+          <div style="padding:22px;background:#fbfcfe">
+            <div style="display:flex;align-items:center;gap:12px">
+              <div style="width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,#1a73d8,#0a2f7d);display:flex;align-items:center;justify-content:center;color:#fff;font-family:'Poppins';font-weight:800;font-size:18px">S</div>
+              <div>
+                <div style="height:9px;width:120px;border-radius:6px;background:#2b4a6f"></div>
+                <div style="height:7px;width:80px;border-radius:6px;background:#c6d4e6;margin-top:7px"></div>
+              </div>
+              <div style="margin-left:auto;display:flex;gap:8px">
+                <span style="height:8px;width:34px;border-radius:6px;background:#d9e3f1"></span>
+                <span style="height:8px;width:34px;border-radius:6px;background:#d9e3f1"></span>
+                <span style="height:8px;width:34px;border-radius:6px;background:#1668d4"></span>
+              </div>
+            </div>
+            <div style="margin-top:18px;border-radius:14px;background:linear-gradient(120deg,#1a73d8,#0d4bad);padding:20px;color:#fff">
+              <div style="height:11px;width:70%;border-radius:6px;background:rgba(255,255,255,0.85)"></div>
+              <div style="height:8px;width:88%;border-radius:6px;background:rgba(255,255,255,0.45);margin-top:10px"></div>
+              <div style="height:8px;width:55%;border-radius:6px;background:rgba(255,255,255,0.45);margin-top:7px"></div>
+              <div style="height:26px;width:110px;border-radius:999px;background:#fff;margin-top:16px"></div>
+            </div>
+            <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:16px">
+              <div style="border-radius:12px;background:#eef4fc;border:1px solid #e0e9f6;padding:14px">
+                <div style="width:26px;height:26px;border-radius:8px;background:#2fc0c0"></div>
+                <div style="height:7px;width:70%;border-radius:5px;background:#c6d4e6;margin-top:12px"></div>
+                <div style="height:6px;width:50%;border-radius:5px;background:#dbe5f2;margin-top:6px"></div>
+              </div>
+              <div style="border-radius:12px;background:#eef4fc;border:1px solid #e0e9f6;padding:14px">
+                <div style="width:26px;height:26px;border-radius:8px;background:#f78fb3"></div>
+                <div style="height:7px;width:70%;border-radius:5px;background:#c6d4e6;margin-top:12px"></div>
+                <div style="height:6px;width:50%;border-radius:5px;background:#dbe5f2;margin-top:6px"></div>
+              </div>
+              <div style="border-radius:12px;background:#eef4fc;border:1px solid #e0e9f6;padding:14px">
+                <div style="width:26px;height:26px;border-radius:8px;background:#1668d4"></div>
+                <div style="height:7px;width:70%;border-radius:5px;background:#c6d4e6;margin-top:12px"></div>
+                <div style="height:6px;width:50%;border-radius:5px;background:#dbe5f2;margin-top:6px"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="height:44px;background:#fff;border-radius:44px 44px 0 0;margin-top:-4px"></div>
+  </section>
+
+  <!-- KEUNGGULAN -->
+  <section id="keunggulan" style="max-width:1200px;margin:0 auto;padding:20px 28px 20px;margin-top:-30px;position:relative;z-index:2">
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:22px">
+      <div style="background:#fff;border:1px solid #e9eff8;border-radius:18px;padding:26px;box-shadow:0 18px 40px rgba(13,75,173,0.08);display:flex;gap:16px;align-items:flex-start">
+        <div style="flex:none;width:52px;height:52px;border-radius:14px;background:linear-gradient(135deg,#e8f0fd,#d5e6fb);display:flex;align-items:center;justify-content:center">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1668d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"/></svg>
+        </div>
+        <div>
+          <h3 style="font-family:'Poppins';font-weight:700;font-size:18px;color:#12332e">Include Hosting</h3>
+          <p style="font-size:14.5px;line-height:1.6;color:#5c6b78;margin-top:6px">Server cepat &amp; stabil sudah termasuk dalam paket. Website sekolah online tanpa biaya tersembunyi.</p>
+        </div>
+      </div>
+      <div style="background:#fff;border:1px solid #e9eff8;border-radius:18px;padding:26px;box-shadow:0 18px 40px rgba(13,75,173,0.08);display:flex;gap:16px;align-items:flex-start">
+        <div style="flex:none;width:52px;height:52px;border-radius:14px;background:linear-gradient(135deg,#e4faf7,#cdf1ec);display:flex;align-items:center;justify-content:center">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#12a3a3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        </div>
+        <div>
+          <h3 style="font-family:'Poppins';font-weight:700;font-size:18px;color:#12332e">Domain Gratis .sch.id</h3>
+          <p style="font-size:14.5px;line-height:1.6;color:#5c6b78;margin-top:6px">Domain resmi sekolah Indonesia kami uruskan pendaftarannya untuk Anda, tanpa ribet.</p>
+        </div>
+      </div>
+      <div style="background:#fff;border:1px solid #e9eff8;border-radius:18px;padding:26px;box-shadow:0 18px 40px rgba(13,75,173,0.08);display:flex;gap:16px;align-items:flex-start">
+        <div style="flex:none;width:52px;height:52px;border-radius:14px;background:linear-gradient(135deg,#fdeaf1,#fbd5e2);display:flex;align-items:center;justify-content:center">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#e0658f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </div>
+        <div>
+          <h3 style="font-family:'Poppins';font-weight:700;font-size:18px;color:#12332e">Call Center 24/7</h3>
+          <p style="font-size:14.5px;line-height:1.6;color:#5c6b78;margin-top:6px">Tim support siap membantu kapan pun. Sekolah tidak pernah dibiarkan sendiri.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LAYANAN -->
+  <section id="layanan" style="max-width:1200px;margin:0 auto;padding:80px 28px 40px">
+    <div style="text-align:center;max-width:640px;margin:0 auto">
+      <span style="font-weight:700;font-size:14px;letter-spacing:0.08em;text-transform:uppercase;color:#1668d4">Layanan Kami</span>
+      <h2 style="font-family:'Poppins';font-weight:800;font-size:42px;line-height:1.1;letter-spacing:-0.02em;margin-top:12px;color:#12332e">Semua Kebutuhan Digital Sekolah, Satu Atap</h2>
+      <p style="font-size:17px;line-height:1.65;color:#5c6b78;margin-top:16px">Dari halaman profil hingga sistem akademik lengkap — Root.net menyiapkan seluruh ekosistem digital sekolah Anda.</p>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:48px">
+      <!-- card template -->
+      <div style="background:#fff;border:1px solid #e9eff8;border-radius:20px;padding:30px;transition:transform .2s,box-shadow .2s" style-hover="transform:translateY(-6px);box-shadow:0 24px 46px rgba(13,75,173,0.12)">
+        <div style="width:56px;height:56px;border-radius:16px;background:linear-gradient(135deg,#1a73d8,#0d4bad);display:flex;align-items:center;justify-content:center">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+        </div>
+        <h3 style="font-family:'Poppins';font-weight:700;font-size:20px;margin-top:20px;color:#12332e">Website Sekolah</h3>
+        <p style="font-size:15px;line-height:1.65;color:#5c6b78;margin-top:8px">Website profil profesional &amp; responsif — berita, agenda, galeri, dan profil guru dalam tampilan modern.</p>
+      </div>
+
+      <div style="background:#fff;border:1px solid #e9eff8;border-radius:20px;padding:30px;transition:transform .2s,box-shadow .2s" style-hover="transform:translateY(-6px);box-shadow:0 24px 46px rgba(13,75,173,0.12)">
+        <div style="width:56px;height:56px;border-radius:16px;background:linear-gradient(135deg,#12a3a3,#0c7d7d);display:flex;align-items:center;justify-content:center">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+        </div>
+        <h3 style="font-family:'Poppins';font-weight:700;font-size:20px;margin-top:20px;color:#12332e">SIAKAD</h3>
+        <p style="font-size:15px;line-height:1.65;color:#5c6b78;margin-top:8px">Sistem Informasi Akademik: kelola nilai, absensi, jadwal, dan data siswa dalam satu dashboard.</p>
+      </div>
+
+      <div style="background:#fff;border:1px solid #e9eff8;border-radius:20px;padding:30px;transition:transform .2s,box-shadow .2s" style-hover="transform:translateY(-6px);box-shadow:0 24px 46px rgba(13,75,173,0.12)">
+        <div style="width:56px;height:56px;border-radius:16px;background:linear-gradient(135deg,#e0658f,#c94b78);display:flex;align-items:center;justify-content:center">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <h3 style="font-family:'Poppins';font-weight:700;font-size:20px;margin-top:20px;color:#12332e">PPDB Online</h3>
+        <p style="font-size:15px;line-height:1.65;color:#5c6b78;margin-top:8px">Penerimaan Peserta Didik Baru online — pendaftaran, seleksi, dan pengumuman yang mudah dikelola.</p>
+      </div>
+
+      <div style="background:#fff;border:1px solid #e9eff8;border-radius:20px;padding:30px;transition:transform .2s,box-shadow .2s" style-hover="transform:translateY(-6px);box-shadow:0 24px 46px rgba(13,75,173,0.12)">
+        <div style="width:56px;height:56px;border-radius:16px;background:linear-gradient(135deg,#1a73d8,#0d4bad);display:flex;align-items:center;justify-content:center">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M7 20h10M9 16v4M15 16v4M8 9l2 2 4-4"/></svg>
+        </div>
+        <h3 style="font-family:'Poppins';font-weight:700;font-size:20px;margin-top:20px;color:#12332e">CBT Online</h3>
+        <p style="font-size:15px;line-height:1.65;color:#5c6b78;margin-top:8px">Computer Based Test untuk ujian &amp; ulangan berbasis komputer — anti curang, koreksi otomatis.</p>
+      </div>
+
+      <div style="background:#fff;border:1px solid #e9eff8;border-radius:20px;padding:30px;transition:transform .2s,box-shadow .2s" style-hover="transform:translateY(-6px);box-shadow:0 24px 46px rgba(13,75,173,0.12)">
+        <div style="width:56px;height:56px;border-radius:16px;background:linear-gradient(135deg,#12a3a3,#0c7d7d);display:flex;align-items:center;justify-content:center">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        </div>
+        <h3 style="font-family:'Poppins';font-weight:700;font-size:20px;margin-top:20px;color:#12332e">RDM Online</h3>
+        <p style="font-size:15px;line-height:1.65;color:#5c6b78;margin-top:8px">Rapor Digital Madrasah — input nilai dan cetak rapor digital sesuai format resmi, cepat &amp; akurat.</p>
+      </div>
+
+      <div style="background:#fff;border:1px solid #e9eff8;border-radius:20px;padding:30px;transition:transform .2s,box-shadow .2s" style-hover="transform:translateY(-6px);box-shadow:0 24px 46px rgba(13,75,173,0.12)">
+        <div style="width:56px;height:56px;border-radius:16px;background:linear-gradient(135deg,#e0658f,#c94b78);display:flex;align-items:center;justify-content:center">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+        </div>
+        <h3 style="font-family:'Poppins';font-weight:700;font-size:20px;margin-top:20px;color:#12332e">E-Learning</h3>
+        <p style="font-size:15px;line-height:1.65;color:#5c6b78;margin-top:8px">Kelas online, materi digital, dan tugas terjadwal — pembelajaran tetap berjalan kapan &amp; di mana saja.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROSES -->
+  <section style="max-width:1200px;margin:0 auto;padding:56px 28px 72px">
+    <div style="background:linear-gradient(135deg,#0d4bad,#0a2f7d);border-radius:28px;padding:52px;color:#fff;position:relative;overflow:hidden">
+      <div style="position:absolute;top:-60px;right:-40px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(47,192,192,0.35),transparent 70%)"></div>
+      <div style="position:relative">
+        <h2 style="font-family:'Poppins';font-weight:800;font-size:34px;letter-spacing:-0.01em;max-width:520px">Cara Mudah Digitalisasi Sekolah Anda</h2>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:40px">
+          <div>
+            <div style="width:48px;height:48px;border-radius:14px;background:rgba(255,255,255,0.14);border:1px solid rgba(255,255,255,0.28);display:flex;align-items:center;justify-content:center;font-family:'Poppins';font-weight:800;font-size:20px;color:#5ee6d0">1</div>
+            <h4 style="font-family:'Poppins';font-weight:700;font-size:18px;margin-top:16px">Konsultasi Gratis</h4>
+            <p style="font-size:14.5px;line-height:1.6;color:rgba(255,255,255,0.82);margin-top:7px">Hubungi kami lewat WhatsApp. Ceritakan kebutuhan sekolah, kami bantu petakan solusinya.</p>
+          </div>
+          <div>
+            <div style="width:48px;height:48px;border-radius:14px;background:rgba(255,255,255,0.14);border:1px solid rgba(255,255,255,0.28);display:flex;align-items:center;justify-content:center;font-family:'Poppins';font-weight:800;font-size:20px;color:#5ee6d0">2</div>
+            <h4 style="font-family:'Poppins';font-weight:700;font-size:18px;margin-top:16px">Setup &amp; Migrasi</h4>
+            <p style="font-size:14.5px;line-height:1.6;color:rgba(255,255,255,0.82);margin-top:7px">Kami siapkan website, domain, hosting, dan sistem — data sekolah dipindahkan dengan aman.</p>
+          </div>
+          <div>
+            <div style="width:48px;height:48px;border-radius:14px;background:rgba(255,255,255,0.14);border:1px solid rgba(255,255,255,0.28);display:flex;align-items:center;justify-content:center;font-family:'Poppins';font-weight:800;font-size:20px;color:#5ee6d0">3</div>
+            <h4 style="font-family:'Poppins';font-weight:700;font-size:18px;margin-top:16px">Pelatihan &amp; Dukungan</h4>
+            <p style="font-size:14.5px;line-height:1.6;color:rgba(255,255,255,0.82);margin-top:7px">Guru &amp; staf dilatih memakai sistem, didukung Call Center 24/7 setiap saat.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAK / CTA -->
+  <section id="kontak" style="background:#f4f8fd;border-top:1px solid #e6eef8">
+    <div style="max-width:1000px;margin:0 auto;padding:80px 28px;text-align:center">
+      <span style="font-weight:700;font-size:14px;letter-spacing:0.08em;text-transform:uppercase;color:#1668d4">Mulai Sekarang</span>
+      <h2 style="font-family:'Poppins';font-weight:800;font-size:44px;line-height:1.1;letter-spacing:-0.02em;margin-top:12px;color:#12332e">Siap Membawa Sekolah Anda ke Era Digital?</h2>
+      <p style="font-size:17px;line-height:1.65;color:#5c6b78;margin-top:16px;max-width:600px;margin-left:auto;margin-right:auto">Konsultasikan kebutuhan digitalisasi sekolah Anda bersama tim Root.net — gratis, tanpa komitmen.</p>
+
+      <div style="display:flex;flex-wrap:wrap;gap:18px;justify-content:center;margin-top:40px">
+        <a href="https://wa.me/6282288231533?text=Halo%20Root.net,%20saya%20ingin%20konsultasi%20digitalisasi%20sekolah" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e0e9f6;border-radius:18px;padding:22px 28px;text-align:left;box-shadow:0 14px 34px rgba(13,75,173,0.08);min-width:280px" style-hover="border-color:#25d366;box-shadow:0 18px 40px rgba(37,211,102,0.18)">
+          <div style="flex:none;width:52px;height:52px;border-radius:14px;background:#25d366;display:flex;align-items:center;justify-content:center">
+            <svg width="27" height="27" viewBox="0 0 24 24" fill="#fff"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.1c-.24.68-1.42 1.31-1.95 1.36-.5.05-1.13.07-1.83-.11-.42-.13-.96-.31-1.66-.61-2.92-1.26-4.82-4.2-4.97-4.4-.15-.19-1.2-1.59-1.2-3.03s.76-2.15 1.03-2.45c.27-.29.58-.36.78-.36l.56.01c.18 0 .42-.07.65.5.24.58.82 2.02.89 2.17.07.15.12.32.02.51-.09.19-.14.31-.28.48-.14.16-.29.36-.42.49-.14.14-.28.29-.12.56.16.27.72 1.18 1.54 1.91 1.06.94 1.95 1.24 2.22 1.38.27.14.43.12.59-.07.16-.19.68-.79.86-1.06.18-.27.36-.22.61-.13.24.09 1.55.73 1.82.86.27.14.44.2.51.31.07.12.07.68-.17 1.35Z"/></svg>
+          </div>
+          <div>
+            <div style="font-size:13px;color:#8a97a6;font-weight:600">WhatsApp</div>
+            <div style="font-family:'Poppins';font-weight:700;font-size:19px;color:#12332e">0822 8823 1533</div>
+          </div>
+        </a>
+        <a href="mailto:kurnia24fajri@gmail.com" style="display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e0e9f6;border-radius:18px;padding:22px 28px;text-align:left;box-shadow:0 14px 34px rgba(13,75,173,0.08);min-width:280px" style-hover="border-color:#1668d4;box-shadow:0 18px 40px rgba(22,104,212,0.18)">
+          <div style="flex:none;width:52px;height:52px;border-radius:14px;background:linear-gradient(135deg,#1a73d8,#0d4bad);display:flex;align-items:center;justify-content:center">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          </div>
+          <div>
+            <div style="font-size:13px;color:#8a97a6;font-weight:600">Email</div>
+            <div style="font-family:'Poppins';font-weight:700;font-size:19px;color:#12332e">kurnia24fajri@gmail.com</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer style="background:#0a2f7d;color:#fff">
+    <div style="max-width:1200px;margin:0 auto;padding:52px 28px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between">
+      <div style="max-width:420px">
+        <span style="display:inline-flex;background:#fff;border-radius:12px;padding:12px 16px"><img src="assets/root-logo.png" alt="Batang Palangki Web" style="height:44px;width:auto;display:block" /></span>
+        <p style="font-size:14.5px;line-height:1.6;color:rgba(255,255,255,0.72);margin-top:16px">Mendigitalisasi sekolah &amp; madrasah di seluruh Indonesia — website, sistem akademik, dan layanan digital dalam satu atap.</p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <a href="https://wa.me/6282288231533" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:10px;color:rgba(255,255,255,0.9);font-weight:600;font-size:15px" style-hover="color:#fff">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="#5ee6d0"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Z"/></svg>
+          0822 8823 1533
+        </a>
+        <a href="mailto:kurnia24fajri@gmail.com" style="display:flex;align-items:center;gap:10px;color:rgba(255,255,255,0.9);font-weight:600;font-size:15px" style-hover="color:#fff">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5ee6d0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          kurnia24fajri@gmail.com
+        </a>
+      </div>
+    </div>
+    <div style="border-top:1px solid rgba(255,255,255,0.14)">
+      <div style="max-width:1200px;margin:0 auto;padding:20px 28px;font-size:13.5px;color:rgba(255,255,255,0.6)">© 2026 Root.net — Wujudkan Sekolah Digital.</div>
+    </div>
+  </footer>
+
+</div>
+</x-dc>
+</body>
+</html>
